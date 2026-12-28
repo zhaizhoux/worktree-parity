@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "worktree-parity"
+version = "0.1.0"
+description = "Verify that an agent worktree received the ignored files selected by .worktreeinclude."
+requires-python = ">=3.11"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "zhaizhoux"}]
+dependencies = []
+
+[project.urls]
+Source = "https://github.com/zhaizhoux/worktree-parity"
+
+[project.scripts]
+worktree-parity = "worktree_parity:main"
+
+[tool.setuptools]
+py-modules = ["worktree_parity"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
